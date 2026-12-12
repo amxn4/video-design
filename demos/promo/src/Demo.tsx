@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Sequence, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { ShaderSwirl } from "./components/remocn/shader-swirl";
 import { ShaderMeshGradient } from "./components/remocn/shader-mesh-gradient";
 import { SoftBlurIn } from "./components/remocn/soft-blur-in";
@@ -112,6 +112,7 @@ export const Demo: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ background: "#000" }}>
+      <Audio src={staticFile("voice.wav")} />
       <Sequence from={0} durationInFrames={237}><S1 /></Sequence>
       <Sequence from={237} durationInFrames={252}><S2 /></Sequence>
       <Sequence from={489} durationInFrames={252}><S3 /></Sequence>
