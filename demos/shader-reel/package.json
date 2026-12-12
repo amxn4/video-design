@@ -1,0 +1,1 @@
+{"name":"vd-demo","version":"1.0.0","private":true,"dependencies":{"@paper-design/shaders-react":"^0.0.84","@remotion/cli":"^4.0.549","@remotion/google-fonts":"^4.0.549","@remotion/transitions":"^4.0.549","react":"^18.3.1","react-dom":"^18.3.1","remotion":"^4.0.549"}}
