@@ -45,6 +45,16 @@ Voraussetzung ist ein Remotion-Projekt (`remotion` installiert). Viele Komponent
 aus der UI-Ebene und erwarten eine Szene mit Timeline-Frames statt Nutzer-Interaktion —
 `docs/getting-started_introduction.md` erklärt die zwei Ebenen.
 
+## Skill (fuer Agents)
+
+`skill/` enthaelt einen Agent-Skill, der die Suche hierher lenkt: erst suchen, dann bauen.
+Installiert liegt er unter `/root/skills/video-design` und ist damit in jeder Session aktiv.
+Suchaufruf:
+
+```bash
+python3 /root/skills/video-design/scripts/find.py "text reveal"
+```
+
 ## Design-Regeln
 
 `docs/craft_design-defaults.md` ist die Regel gegen generisches AI-Aussehen (Abstände,
